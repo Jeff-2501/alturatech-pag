@@ -1,0 +1,54 @@
+Variables de entorno (Tus Claves Secretas - ¡MUY IMPORTANTE!)
+
+.env
+.env.local
+.env.production
+.env.development.local
+.env.test.local
+
+Carpetas de dependencias y compilación (No se deben subir a GitHub)
+
+node_modules/
+dist/
+dist-ssr/
+.vite/
+
+Logs y archivos temporales de depuración
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+Archivos del sistema macOS / Editores
+
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+.vscode/
+.idea/# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
